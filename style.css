@@ -1,0 +1,43 @@
+
+/* General styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+    text-align: center;
+}
+
+/* Header */
+header {
+    background-color: #24292e;
+    color: white;
+    padding: 30px;
+}
+
+/* Main content */
+main {
+    padding: 40px 20px;
+}
+
+a {
+    display: inline-block;
+    background-color: #0366d6;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+a:hover {
+    background-color: #024ea2;
+}
+
+/* Footer */
+footer {
+    background-color: #24292e;
+    color: white;
+    padding: 15px;
+    margin-top: 30px;
+}
